@@ -45,3 +45,12 @@ build
 *_BETA.sch
 *_beta.brd
 *_BETA.brd
+
+# KiCad
+*.history/
+*-backups/
+*fp-lib-table
+*sym-lib-table
+*.kicad_prl
+*.kicad_pro-bak
+*.kicad*.lck
